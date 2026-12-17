@@ -1,4 +1,4 @@
-edited by tejas
+Edited by tejas
 # Node.js
 
 Node.js is an open-source, cross-platform JavaScript runtime environment.
